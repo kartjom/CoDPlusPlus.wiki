@@ -15,6 +15,6 @@
 
 <div>
 <b><span>2. <span color="blue">Entity</span>? target</span></b>
-<div>&emsp;Target that was hit with a raycast. If none, will be <b>undefined</b>.</div>
+<div>&emsp;Target that was hit during raycast. If none, will be <b>undefined</b>.</div>
 <br>
 </div>
