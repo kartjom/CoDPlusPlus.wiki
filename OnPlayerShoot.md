@@ -2,7 +2,7 @@
 <br><br>
 
 <h2 color="blue">Description</h2>
-<p>Called every time player shoots their weapon.</p>
+<p>Called every time players shoot their weapon.</p>
 <br>
 
 <h2 color="blue">Arguments</h2>
