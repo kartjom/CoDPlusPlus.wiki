@@ -30,3 +30,26 @@
 <div>&emsp;• status</div>
 <div>&emsp;• body</div>
 </h4>
+
+<br>
+<h3>Example</h3>
+
+```js
+do_async_http_request(host, endpoint)
+{
+	handle = http_get(host, endpoint); // At this point the request has started
+	
+	while( await(handle)["pending"] ) wait 0.1; // Awaiting completion of the task
+	
+	result = await(handle); // Obtain the result
+	iprintln("[" + result["status"] + "] - " + result["body"]); // Print request status and body
+}
+
+CodeCallback_OnPlayerSay(ePlayer, sText, iMode, bConsole)
+{
+	if (sText == "http")
+	{
+		thread do_async_http_request("https://someimportantwebsite.com", "/?num=5"); // http_get is blocking, so start new thread
+	}
+}
+```
