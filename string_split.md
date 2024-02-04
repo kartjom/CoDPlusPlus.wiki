@@ -13,7 +13,7 @@
 </h4>
 
 <h4>
-<b>1. <a href="">string</a> delimiter</b>
+<b>2. <a href="">string</a> delimiter</b>
 <div>&emsp;The string will be separated wherever this sequence is found.</div>
 </h4>
 
