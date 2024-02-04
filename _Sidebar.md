@@ -1,7 +1,7 @@
 <h3>Overview</h3>
 <ul>
 <li><a href="setup" rel="nofollow">Setup</a></li>
-<li><a href="map_bindings" rel="nofollow">Map Bindings</a></li>
+<li><a href="Map-Bindings" rel="nofollow">Map Bindings</a></li>
 </ul>
 <hr></hr>
 
