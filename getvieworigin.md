@@ -5,7 +5,6 @@
 <p>Returns player's view origin (camera position).</p>
 <br>
 
-<br>
 <h2><a href="">Returns</a></h2>
 <h4>
 <b>1. <a href="">Vector3</a></b>
