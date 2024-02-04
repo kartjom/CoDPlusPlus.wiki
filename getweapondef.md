@@ -5,6 +5,13 @@
 <p>Returns indexed array of weapon's info or <b>undefined</b> if weapon of given index doesn't exist.</p>
 <br>
 
+<h2><a href="">Arguments</a></h2>
+
+<h4>
+<b>1. <a href="">int</a> index</b>
+<div>&emsp;Index of the weapon.</div>
+</h4>
+
 <br>
 <h2><a href="">Returns</a></h2>
 <h4>
