@@ -33,5 +33,5 @@
 
 <h4>
 <b>1. <a href="">string</a> text</b>
-<div>&emsp;What to show instead of original text. Set to "" to stop the message from displaying. Not returning will show original text.</div>
+<div>&emsp;Return string to replace the message. Set to "" to stop the message from displaying.</div>
 </h4>
