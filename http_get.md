@@ -4,7 +4,7 @@
 <h2><a href="">Description</a></h2>
 <p>
 <div>Launches an asynchronous <b>GET</b> request to a HTTP(s) server.</div>
-<div>This operation is blocking and should be used together with <a href="await">await</a> on a separate thread.</div>
+<div>This operation is blocking and must be used together with <a href="await">await</a> on a separate thread.</div>
 </p>
 <br>
 
