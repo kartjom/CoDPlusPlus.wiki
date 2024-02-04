@@ -16,3 +16,15 @@
 <b>2. <a href="">Entity</a> target</b>
 <div>&emsp;Target that was hit during raycast. If none, will be undefined.</div>
 </h4>
+
+<br>
+<h3>Example</h3>
+
+```js
+CodeCallback_OnPlayerMelee(ePlayer, eTarget)
+{
+	weapon = ePlayer getweaponslotinfo( ePlayer getweaponindex() ); // Get info about the weapon
+
+	iprintln("melee: " + ePlayer.name + " | " + weapon["name"]);
+}
+```
