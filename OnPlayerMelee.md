@@ -8,11 +8,11 @@
 <h2><a href="">Arguments</a></h2>
 
 <h4>
-<b><span>1. <a href="">Player</a> player</span></b>
+<b>1. <a href="">Player</a> player</b>
 <div>&emsp;The player who melee attacked.</div>
 </h4>
 
 <h4>
-<b><span>2. <a href="">Entity</a> target</span></b>
+<b>2. <a href="">Entity</a> target</b>
 <div>&emsp;Target that was hit during raycast. If none, will be undefined.</div>
 </h4>
