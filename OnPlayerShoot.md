@@ -11,3 +11,15 @@
 <b>1. <a href="">Player</a> player</b>
 <div>&emsp;The player who shot.</div>
 </h4>
+
+<br>
+<h3>Example</h3>
+
+```js
+CodeCallback_OnPlayerShoot(ePlayer)
+{	
+	weapon = ePlayer getweaponslotinfo( ePlayer getweaponindex() ); // Get info about the weapon
+	
+	iprintln("[" + weapon["number"] + "] " + weapon["name"] + " - " + weapon["clip"] + "/" + weapon["reserve"]);
+}
+```
