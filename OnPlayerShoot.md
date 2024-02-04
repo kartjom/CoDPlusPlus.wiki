@@ -1,21 +1,14 @@
-<h3><pre>CodeCallback_OnPlayerInactivity( <a href="">Player</a> player )</pre></h3>
+<h3><pre>CodeCallback_OnPlayerShoot( <span color="blue">Player</span> player )</pre></h3>
 <br><br>
 
-<h2><a href="">Description</a></h2>
-<p>Called when player is about to be kicked for inactivity. This only works when <b>g_inactivity</b> is properly set.</p>
+<h2 color="blue">Description</h2>
+<p>Called every time players shoot their weapon.</p>
 <br>
 
-<h2><a href="">Arguments</a></h2>
+<h2 color="blue">Arguments</h2>
 
-<h4>
-<b><span>1. <a href="">Player</a> player</span></b>
-<div>&emsp;The player to be kicked.</div>
-</h4>
-
+<div>
+<b><span>1. <span color="blue">Player</span> player</span></b>
+<div>&emsp;The player who shot.</div>
 <br>
-<h2><a href="">Returns</a></h2>
-
-<h4>
-<b><span>1. <a href="">bool</a> shouldKick</span></b>
-<div>&emsp;Return 'false' to reset inactivity timer for this player. Player will not be kicked.</div>
-</h4>
+</div>
