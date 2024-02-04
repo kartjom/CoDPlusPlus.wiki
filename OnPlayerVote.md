@@ -1,4 +1,4 @@
-<h3><pre>CodeCallback_OnPlayerVote( <span color="blue">Player</span> player, <span color="blue">Player</span> player )</pre></h3>
+<h3><pre>CodeCallback_OnPlayerVote( <span color="blue">Player</span> player, <span color="blue">string</span> vote )</pre></h3>
 <br><br>
 
 <h2 color="blue">Description</h2>
