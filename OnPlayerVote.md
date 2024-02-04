@@ -14,5 +14,5 @@
 
 <h4>
 <b>2. <a href="">string</a> vote</b>
-<div>&emsp;String value of the vote. For <b>F1</b> will be <b>yes</b>, for <b>F2</b> will be <b>no</b></div>
+<div>&emsp;String value of the vote. For F1 will be 'yes', for F2 will be 'no'</div>
 </h4>
