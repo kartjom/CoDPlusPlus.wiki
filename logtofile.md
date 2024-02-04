@@ -1,4 +1,4 @@
-<h3><pre>logtofile( <a href="">string</a> message)</pre></h3>
+<h3><pre>logtofile( <a href="">string</a> message )</pre></h3>
 <br><br>
 
 <h2><a href="">Description</a></h2>
