@@ -36,3 +36,25 @@
 <div>&emsp;What to show instead of original text. Set to "" to stop the message from displaying.</div>
 <div>&emsp;Not returning will show original text.</div>
 </h4>
+
+<br>
+<h3>Example</h3>
+
+```js
+CodeCallback_OnPlayerSay(ePlayer, sText, iMode, bConsole)
+{	
+	if (string_startswith(sText, "ignore"))
+	{
+		iprintln("Message blocked");
+		return ""; // Message won't show up in chat
+	}
+	
+	if (string_startswith(sText, "replace"))
+	{
+		iprintln("Message replaced");
+		return "text replaced"; // Original message will be replaced
+	}
+
+	// If nothing is returned, original message will show up without changes
+}
+```
