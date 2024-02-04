@@ -1,1 +1,20 @@
-test
+<h1>What are Map Bindings?</h1>
+<div>CoDPlusPlus introduces something called <b>'Map Bindings'</b>. It allows for dynamic mod switching without the need for a server restart.</div>
+<div>You can specify which mod will be used for specific maps, as well as default fallback if the map is not listed in the file.</div>
+
+<h1>Usage</h1>
+<div>Simply create a file in CoD root directory and name it <b>map_bindings.txt</b>.</div>
+<br></br>
+
+<div>Inside the file you need to follow a specific syntax: <b>map_name=path_to_mod</b></div>
+<div>You can also specify <b>default</b> binding. If the map is not listed here, it will act as a fallback. Without it, the mod simply won't change and it will use the previous one.</div>
+
+<br></br>
+<div>Example file:</div>
+<br></br>
+
+```
+mp_carentan=mods/jump_mod
+mp_rhinevalley=mods/whatever
+default=uo
+```
