@@ -1,22 +1,20 @@
-<h3><pre>CodeCallback_OnPlayerInactivity( <span style="color: blue;">Player</span> player )</pre></h3>
+<h3><pre>CodeCallback_OnPlayerInactivity( <a href="">Player</a> player )</pre></h3>
 <br><br>
 
-<h2 style="color: blue;">Description</h2>
+<h2><a href="">Description</a></h2>
 <p>Called when player is about to be kicked for inactivity. This only works when <b>g_inactivity</b> is properly set.</p>
 <br>
 
-<h2 style="color: blue;">Arguments</h2>
+<h2><a href="">Arguments</a></h2>
 
-<div>
-<b><span>1. <span style="color: blue;">Player</span> player</span></b>
+<h4>
+<b>1. <a href="">Player</a> player</b>
 <div>&emsp;The player to be kicked.</div>
-<br>
-</div>
+</h4>
 
-<h2 style="color: blue;">Returns</h2>
-$${\color{red}Red}$$
-<div>
-<b><span>1. <span style="color: blue;">bool</span> shouldKick</span></b>
-<div>&emsp;Return <b>false</b> to reset inactivity timer for this player. Player will not be kicked.</div>
 <br>
-</div>
+<h2><a href="">Returns</a></h2>
+<h4>
+<b>1. <a href="">bool</a> shouldKick</b>
+<div>&emsp;Return 'false' to reset inactivity timer for this player. Player will not be kicked.</div>
+</h4>
