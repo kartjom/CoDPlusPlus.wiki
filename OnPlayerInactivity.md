@@ -20,5 +20,3 @@ $${\color{red}Red}$$
 <div>&emsp;Return <b>false</b> to reset inactivity timer for this player. Player will not be kicked.</div>
 <br>
 </div>
-
-$${\color{red}Welcome \space \color{lightblue}To \space \color{orange}Stackoverflow}$$
