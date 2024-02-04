@@ -1,20 +1,18 @@
-<h3><pre>CodeCallback_OnPlayerMelee( <span color="blue">Player</span> player, <span color="blue">Entity</span>? target )</pre></h3>
+<h3><pre>CodeCallback_OnPlayerMelee( <a href="">Player</a> player, <a href="">Entity</a>? target )</pre></h3>
 <br><br>
 
-<h2 color="blue">Description</h2>
+<h2><a href="">Description</a></h2>
 <p>Called every time players melee attack.</p>
 <br>
 
-<h2 color="blue">Arguments</h2>
+<h2><a href="">Arguments</a></h2>
 
-<div>
-<b><span>1. <span color="blue">Player</span> player</span></b>
-<div>&emsp;The player who shot.</div>
-<br>
-</div>
+<h4>
+<b><span>1. <a href="">Player</a> player</span></b>
+<div>&emsp;The player who melee attacked.</div>
+</h4>
 
-<div>
-<b><span>2. <span color="blue">Entity</span>? target</span></b>
-<div>&emsp;Target that was hit during raycast. If none, will be <b>undefined</b>.</div>
-<br>
-</div>
+<h4>
+<b><span>2. <a href="">Entity</a> target</span></b>
+<div>&emsp;Target that was hit during raycast. If none, will be undefined.</div>
+</h4>
