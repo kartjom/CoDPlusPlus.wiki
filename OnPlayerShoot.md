@@ -1,14 +1,13 @@
-<h3><pre>CodeCallback_OnPlayerShoot( <span color="blue">Player</span> player )</pre></h3>
+<h3><pre>CodeCallback_OnPlayerShoot( <a href="">Player</a> player )</pre></h3>
 <br><br>
 
-<h2 color="blue">Description</h2>
+<h2><a href="">Description</a></h2>
 <p>Called every time players shoot their weapon.</p>
 <br>
 
-<h2 color="blue">Arguments</h2>
+<h2><a href="">Arguments</a></h2>
 
-<div>
-<b><span>1. <span color="blue">Player</span> player</span></b>
+<h4>
+<b><span>1. <a href="">Player</a> player</span></b>
 <div>&emsp;The player who shot.</div>
-<br>
-</div>
+</h4>
