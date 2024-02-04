@@ -1,4 +1,4 @@
-<h3><pre>CodeCallback_OnVoteCalled( <a href="">Player</a> player, <a href="">string</a> voteType, <a href="">string</a>[] params)</pre></h3>
+<h3><pre>CodeCallback_OnVoteCalled( <a href="">Player</a> player, <a href="">string</a> voteType, <a href="">string</a>[] params )</pre></h3>
 <br><br>
 
 <h2><a href="">Description</a></h2>
