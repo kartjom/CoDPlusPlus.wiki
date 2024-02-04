@@ -1,4 +1,4 @@
-<h3><pre>CodeCallback_OnPlayerMelee( <span color="blue">Player</span> player, <span color="blue">Entity</span>? target)</pre></h3>
+<h3><pre>CodeCallback_OnPlayerMelee( <span color="blue">Player</span> player, <span color="blue">Entity</span>? target )</pre></h3>
 <br><br>
 
 <h2 color="blue">Description</h2>
