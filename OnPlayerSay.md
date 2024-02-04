@@ -8,32 +8,30 @@
 <h2><a href="">Arguments</a></h2>
 
 <h4>
-<b><span>1. <a href="">Player</a> player</span></b>
+<b>1. <a href="">Player</a> player</b>
 <div>&emsp;The player which sent the message.</div>
 </h4>
 
 <h4>
-<b><span>2. <a href="">string</a> text</span></b>
+<b>2. <a href="">string</a> text</b>
 <div>&emsp;The message's content.</div>
 </h4>
 
-<div>
-<b><span>3. <span color="blue">int</span> mode</span></b>
+<h4>
+<b>3. <a href="">int</a> mode</b>
 <div>&emsp;Enum for chat type.</div>
-<div>&emsp;<b>All = 0</b>, <b>Team = 1</b>, <b>VChat = 2</b></div>
+<div>&emsp;All = 0, Team = 1, VChat = 2</div>
+</h4>
+
+<h4>
+<b>4. <a href="">bool</a> console</b>
+<div>&emsp;True if message was sent via 'say' or 'say_team' commands.</div>
+</h4>
+
 <br>
-</div>
+<h2><a href="">Returns</a></h2>
 
-<div>
-<b><span>4. <span color="blue">bool</span> console</span></b>
-<div>&emsp;True if message was sent via <b>say</b> or <b>say_team</b> commands.</div>
-<br>
-</div>
-
-<h2 color="blue">Returns</h2>
-
-<div>
-<b><span>1. <span color="blue">string</span> text</span></b>
+<h4>
+<b>1. <a href="">string</a> text</b>
 <div>&emsp;What to show instead of original text. Set to "" to stop the message from displaying. Not returning will show original text.</div>
-<br>
-</div>
+</h4>
