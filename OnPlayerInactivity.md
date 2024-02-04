@@ -14,7 +14,7 @@
 </div>
 
 <h2 style="color: blue;">Returns</h2>
-
+$${\color{red}Red}$$
 <div>
 <b><span>1. <span style="color: blue;">bool</span> shouldKick</span></b>
 <div>&emsp;Return <b>false</b> to reset inactivity timer for this player. Player will not be kicked.</div>
