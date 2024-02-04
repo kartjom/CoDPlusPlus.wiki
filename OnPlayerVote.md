@@ -14,7 +14,7 @@
 </div>
 
 <div>
-<b><span>2. <span color="blue">string</span> vote</span></b>
+<b><span>2. <a href="">string</a> vote</span></b>
 <div>&emsp;String value of the vote. For <b>F1</b> will be <b>yes</b>, for <b>F2</b> will be <b>no</b></div>
 <br>
 </div>
