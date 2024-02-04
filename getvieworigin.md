@@ -2,7 +2,7 @@
 <br><br>
 
 <h2><a href="">Description</a></h2>
-<p>Returns player's view origin.</p>
+<p>Returns player's view origin (camera position).</p>
 <br>
 
 <br>
