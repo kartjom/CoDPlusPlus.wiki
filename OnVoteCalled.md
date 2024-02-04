@@ -38,7 +38,7 @@ CodeCallback_OnVoteCalled(ePlayer, sVoteType, aVoteInfo)
 	if (sVoteType == "map_restart")
 	{
 		iprintln("Vote canceled");
-		return false;
+		return false; // Vote will not happen
 	}
 }
 ```
