@@ -5,7 +5,7 @@
 <p>Called when players vote.</p>
 <br>
 
-<h2 color="blue">Arguments</h2>
+<h2><a href="">Arguments</a></h2>
 
 <div>
 <b><span>1. <span color="blue">Player</span> player</span></b>
