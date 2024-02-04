@@ -1,23 +1,21 @@
-<h3><pre>CodeCallback_OnPlayerSay( <span color="blue">Player</span> player, <span color="blue">string</span> text, <span color="blue">int</span> mode, <span color="blue">bool</span> console )</pre></h3>
+<h3><pre>CodeCallback_OnPlayerSay( <a href="">Player</a> player, <a href="">string</a> text, <a href="">int</a> mode, <a href="">bool</a> console )</pre></h3>
 <br><br>
 
-<h2 color="blue">Description</h2>
+<h2><a href="">Description</a></h2>
 <p>Called when a player dispatches a chat message.</p>
 <br>
 
-<h2 color="blue">Arguments</h2>
+<h2><a href="">Arguments</a></h2>
 
-<div>
-<b><span>1. <span color="blue">Player</span> player</span></b>
+<h4>
+<b><span>1. <a href="">Player</a> player</span></b>
 <div>&emsp;The player which sent the message.</div>
-<br>
-</div>
+</h4>
 
-<div>
-<b><span>2. <span color="blue">string</span> text</span></b>
+<h4>
+<b><span>2. <a href="">string</a> text</span></b>
 <div>&emsp;The message's content.</div>
-<br>
-</div>
+</h4>
 
 <div>
 <b><span>3. <span color="blue">int</span> mode</span></b>
