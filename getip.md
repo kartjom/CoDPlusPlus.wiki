@@ -5,7 +5,6 @@
 <p>Returns the player's IP address.</p>
 <br>
 
-<br>
 <h2><a href="">Returns</a></h2>
 <h4>
 <b>1. <a href="">string</a></b>
