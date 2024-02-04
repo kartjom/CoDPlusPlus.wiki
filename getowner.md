@@ -7,6 +7,6 @@
 
 <h2><a href="">Returns</a></h2>
 <h4>
-<b>1. <a href="">Entity</a> owner</b>
+<b>1. <a href="">Entity</a></b>
 <div>&emsp;Owner entity.</div>
 </h4>
