@@ -8,6 +8,6 @@
 <h2><a href="">Arguments</a></h2>
 
 <h4>
-<b><span>1. <a href="">Player</a> player</span></b>
+<b>1. <a href="">Player</a> player</b>
 <div>&emsp;The player who shot.</div>
 </h4>
