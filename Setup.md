@@ -4,4 +4,4 @@
 
 
 <h1>Callbacks</h1>
-<div>To take advantage of new engine callbacks, you need to declare them in a <b>maps/mp/gametypes/_codplusplus.gsc</b> file. This is the entry point, thus they won't be recognized if declared elsewhere.</div>
+<div>To take advantage of new engine callbacks, you need to declare them in the <b>maps/mp/gametypes/_codplusplus.gsc</b> file. This is the entry point, thus they won't be recognized if declared elsewhere.</div>
