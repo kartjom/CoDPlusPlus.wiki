@@ -1,8 +1,8 @@
-<h1>Usage</h1>
-<div>CoDPlusPlus will only work on <b>CoDUO MP v1.51</b> on <b>Windows</b>.</div>
-<br/>
+> [!WARNING]
+> CoDPlusPlus will only work on <b>CoDUO MP v1.51</b> on <b>Windows</b>
 
-<div>To use it, download the <b>CoDPlusPlus.dll</b> file from <b>releases</b> or compile it yourself. Place the file in CoD root directory.</div>
+<h1>Usage</h1>
+<div>Download the <b>CoDPlusPlus.dll</b> file from <b>releases</b> or compile it yourself. Place the file in CoD root directory.</div>
 <br/>
 
 <div>I recommend using dedicated <a href="https://github.com/kartjom/CoDPlusPlus/releases/tag/injector">injector</a> to run the library. Simply download it, put it in the same place as <b>CoDPlusPlus.dll</b> and <b>CoDUOMP.exe</b> and run it instead of original game executable.</div>
