@@ -1,6 +1,6 @@
 <h3>Overview</h3>
 <ul>
-<li><a href="Setup" rel="nofollow">Setup</a></li>
+<li><a href="/" rel="nofollow">Setup</a></li>
 <li><a href="Map-Bindings" rel="nofollow">Map Bindings</a></li>
 </ul>
 <hr></hr>
