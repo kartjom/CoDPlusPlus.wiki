@@ -1,4 +1,4 @@
-> [!WARNING]
+> [!NOTE]
 > CoDPlusPlus will only work on <b>CoDUO MP v1.51</b> on <b>Windows</b>
 
 <h1>Usage</h1>
