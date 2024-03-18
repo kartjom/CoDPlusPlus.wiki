@@ -22,7 +22,6 @@
 <h3>Functions</h3>
 <ul>
 <li><a href="console" rel="nofollow">console</a></li>
-<li><a href="logtofile" rel="nofollow">logtofile</a></li>
 <li><a href="getsystemtime" rel="nofollow">getsystemtime</a></li>
 <br>
 <li><a href="getweapondef" rel="nofollow">getweapondef</a></li>
