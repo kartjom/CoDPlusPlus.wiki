@@ -6,7 +6,7 @@
 <div>In your CoD root directory create new folder and name it <b>codplusplus</b>. Inside, create <b>map_bindings.txt</b> file.</div>
 <br></br>
 
-<div>Inside the file you need to follow a specific syntax: <b>map_name=path_to_mod</b></div>
+<div>The file needs to follow a strict <b>key=value</b> syntax: <b>map_name=path_to_mod</b></div>
 <div>You can also specify <b>default</b> binding. If the map is not listed here, it will act as a fallback. Without it, the mod simply won't change and it will use the current one from <b>fs_game</b> cvar.</div>
 
 <br></br>
