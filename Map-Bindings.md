@@ -3,7 +3,7 @@
 <div>You can specify which mod will be used for specific maps, as well as default fallback if the map is not listed in the file.</div>
 
 <h1>Usage</h1>
-<div>Simply create a file in CoD root directory and name it <b>map_bindings.txt</b>.</div>
+<div>In your CoD root directory create new folder and name it <b>codplusplus</b>. Inside, create <b>map_bindings.txt</b> file.</div>
 <br></br>
 
 <div>Inside the file you need to follow a specific syntax: <b>map_name=path_to_mod</b></div>
