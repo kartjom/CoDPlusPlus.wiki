@@ -7,6 +7,8 @@
 <br></br>
 
 <div>The file needs to follow a strict syntax: <b>map_name=path_to_mod</b></div>
+<br></br>
+
 <div>You can also specify <b>default</b> binding. If the map is not listed here, it will act as a fallback. Without it, the mod simply won't change and it will use the current one from <b>fs_game</b> cvar.</div>
 
 <br></br>
