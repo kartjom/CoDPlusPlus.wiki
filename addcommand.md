@@ -34,5 +34,5 @@ print_hello(args)
 }
 
 ...
-addcommand("print_hello", ::print_hello);
+addcommand("print_hello", ::print_hello); // Register new console command
 ```
