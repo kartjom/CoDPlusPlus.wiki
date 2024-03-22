@@ -27,8 +27,8 @@
 
 ```js
 iprintln( getsystemtime() );
-// e.g. prints: "1711102812"
+// prints: "1711102812"
 
 iprintln( getsystemtime("%d.%m.%Y %H:%M:%S") );
-// e.g. prints: "22.03.2024 11:21:26"
+// prints: "22.03.2024 11:21:26"
 ```
