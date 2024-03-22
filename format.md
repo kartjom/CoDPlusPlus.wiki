@@ -2,8 +2,8 @@
 <br><br>
 
 <h2><a href="">Description</a></h2>
-<p>Formats the specified values into the string.</p>
-<p>Internally this uses <a href="https://github.com/fmtlib/fmt">{fmt}</a> library. Follow this format: <a href="https://fmt.dev/latest/index.html">https://fmt.dev/latest/index.html</a></p>
+<p>Formats specified values into the string.</p>
+<p>Internally uses <a href="https://github.com/fmtlib/fmt">{fmt}</a> library. Follow this format: <a href="https://fmt.dev/latest/index.html">https://fmt.dev/latest/index.html</a></p>
 <br>
 
 <h2><a href="">Arguments</a></h2>
