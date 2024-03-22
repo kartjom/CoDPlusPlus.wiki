@@ -13,7 +13,7 @@
 </h4>
 
 <h4>
-<b>2. <a href="">Entity</a> target</b>
+<b>2. <a href="">Entity</a>? target</b>
 <div>&emsp;Target that was hit during raycast. If none, will be undefined.</div>
 </h4>
 
