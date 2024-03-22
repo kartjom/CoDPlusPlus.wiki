@@ -27,6 +27,7 @@
 <li><a href="getweapondef" rel="nofollow">getweapondef</a></li>
 <li><a href="getweaponindexbyname" rel="nofollow">getweaponindexbyname</a></li>
 <br>
+<li><a href="format" rel="nofollow">format</a></li>
 <li><a href="string_toupper" rel="nofollow">string_toupper</a></li>
 <li><a href="string_tolower" rel="nofollow">string_tolower</a></li>
 <li><a href="string_startswith" rel="nofollow">string_startswith</a></li>
