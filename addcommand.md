@@ -9,7 +9,7 @@
 
 <h4>
 <b>1. <a href="">string</a> name</b>
-<div>&emsp;The function to run when the concommand is executed.</div>
+<div>&emsp;The function to run when the command is executed.</div>
 <p>&emsp;This cannot be a name of existing console command or console variable. It will silently fail if it is.</p>
 </h4>
 
