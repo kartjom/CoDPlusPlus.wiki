@@ -30,5 +30,6 @@
 <h3>Example</h3>
 
 ```js
-
+iprintln( format("{} {} {} {:.4f} {} {} {}", undef, "str", (1, 2, 3), 13.84, 360, ePlayer, ::my_custom_function) );
+// e.g result: "undefined str (1.00 2.00 3.00) 13.8400 kartjom <function 505>"
 ```
