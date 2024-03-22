@@ -29,9 +29,10 @@ print_hello(args)
 	
 	for (i = 0; i < args.size; i++)
 	{
-		iprintln(args[i]);
+		iprintln( args[i] );
 	}
 }
 
+...
 addcommand("print_hello", ::print_hello);
 ```
