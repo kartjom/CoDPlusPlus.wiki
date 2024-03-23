@@ -2,7 +2,7 @@
 <br><br>
 
 <h2><a href="">Description</a></h2>
-<p>Creates a server-sided console command that runs a function in gsc.</p>
+<p>Creates a server-sided console command that runs a function in Gsc.</p>
 <br>
 
 <h2><a href="">Arguments</a></h2>
