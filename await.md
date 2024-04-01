@@ -4,7 +4,7 @@
 <h2><a href="">Description</a></h2>
 <p>
 <div>Used to wait for and obtain data from asynchronous task. Used closely with <a href="http_get">http_get</a>.</div>
-<div>When completed, result must be read within 3 seconds as it will be auto disposed after this time.</div>
+<div>When completed, result will be auto disposed after some time by the garbage collector.</div>
 </p>
 <br>
 
