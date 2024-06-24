@@ -29,7 +29,7 @@ client_hello(ply, args)
 
 	for (i = 0; i < args.size; i++)
 	{
-		iprintln(args[i]);
+		iprintln( args[i] );
 	}
 }
 
