@@ -1,4 +1,4 @@
-<h3><pre>CodeCallback_OnPlayerVote( <a href="">Player</a> player, <a href="">string</a> vote )</pre></h3>
+<h3><pre>CodeCallback_OnPlayerVote( <a href="">Player</a> player, <a href="">bool</a> vote )</pre></h3>
 <br><br>
 
 <h2><a href="">Description</a></h2>
@@ -13,6 +13,6 @@
 </h4>
 
 <h4>
-<b>2. <a href="">string</a> vote</b>
-<div>&emsp;String value of the vote. For F1 will be 'yes', for F2 will be 'no'</div>
+<b>2. <a href="">bool</a> vote</b>
+<div>&emsp;Boolean value reflecting player's choice.</div>
 </h4>
