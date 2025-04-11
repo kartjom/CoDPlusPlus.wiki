@@ -15,6 +15,6 @@
 <br>
 <h2><a href="">Returns</a></h2>
 <h4>
-<b>1. <a href="">bool</a> shouldKick</b>
-<div>&emsp;Return 'false' to reset inactivity timer for this player. Player will not be kicked.</div>
+<b>1. <a href="">bool</a> resetInactivity</b>
+<div>&emsp;Return 'true' to reset inactivity timer for this player. Player will not be kicked.</div>
 </h4>
