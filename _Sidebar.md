@@ -12,8 +12,8 @@
 <li><a href="OnPlayerMelee" rel="nofollow">OnPlayerMelee</a></li>
 <li><a href="OnPlayerSay" rel="nofollow">OnPlayerSay</a></li>
 <li><a href="OnPlayerVote" rel="nofollow">OnPlayerVote</a></li>
-<li><a href="OnPlayerInactivity" rel="nofollow">OnPlayerInactivity</a></li>
 <li><a href="OnPlayerVoteCall" rel="nofollow">OnPlayerVoteCall</a></li>
+<li><a href="OnPlayerInactivity" rel="nofollow">OnPlayerInactivity</a></li>
 <li><a href="OnProjectileBounce" rel="nofollow">OnProjectileBounce</a></li>
 <li><a href="OnProjectileExplode" rel="nofollow">OnProjectileExplode</a></li>
 </ul>
