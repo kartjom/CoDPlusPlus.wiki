@@ -1,4 +1,4 @@
-<h3><pre>CodeCallback_OnVoteCalled( <a href="">Player</a> player, <a href="">string</a> voteType, <a href="">string</a>[] params )</pre></h3>
+<h3><pre>CodeCallback_OnPlayerVoteCall( <a href="">Player</a> player, <a href="">string</a> voteType, <a href="">string</a>[] params )</pre></h3>
 <br><br>
 
 <h2><a href="">Description</a></h2>
@@ -9,7 +9,7 @@
 
 <h4>
 <b>1. <a href="">Player</a> player</b>
-<div>&emsp;The player that called a vote.</div>
+<div>&emsp;The player that called the vote.</div>
 </h4>
 
 <h4>
@@ -33,7 +33,7 @@
 <h3>Example</h3>
 
 ```js
-CodeCallback_OnVoteCalled(ePlayer, sVoteType, aVoteInfo)
+CodeCallback_OnPlayerVoteCall(ePlayer, sVoteType, aVoteInfo)
 {
 	if (sVoteType == "map_restart")
 	{
