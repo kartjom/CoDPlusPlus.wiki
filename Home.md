@@ -10,6 +10,9 @@
 <h1>Callbacks</h1>
 <div>To take advantage of new engine callbacks, you need to declare them in the <b>maps/mp/gametypes/_codplusplus.gsc</b> file. This is the entry point, thus they won't be recognized if declared elsewhere.</div>
 
+<h1>Cracked clients</h1>
+<div>You can enable or disable cracked clients at any time using the <b>sv_cracked</b> cvar.</div>
+
 <h1>DevGui</h1>
 <div>Client build has access to the debug menu through '<b>devgui</b>' console command for troubleshooting and utility options.</div>
 <br/>
